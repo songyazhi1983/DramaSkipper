@@ -1,1 +1,1 @@
-{"versionName": "2.3.2", "versionCode": 20302, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.3.2: 检查更新改走国内可达线路（Pages 的 update.json + 镜像兜底），不再依赖国内经常连不上的 api.github.com", "updatedAt": "2026-12-11 17:59"}
+{"versionName": "2.3.3", "versionCode": 20303, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.3.3: 检查更新改为 6 个源并行探测（新增 jsDelivr 三个国内 CDN 域名），最快 1 秒出结果；仍全部不可达时错误信息会列出每个源的失败原因", "updatedAt": "2026-12-11 18:06"}
