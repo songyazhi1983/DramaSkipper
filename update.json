@@ -1,1 +1,1 @@
-{"versionName": "2.4.2", "versionCode": 20402, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.4.2: 修复\"发现新版本却看不到更新卡\"——安装按钮同步出现在「关于与更新」分区里，手动检查发现新版本时自动滚回顶部；顶部卡片与底部按钮下载状态同步", "updatedAt": "2026-12-15 15:23"}
+{"versionName": "2.4.3", "versionCode": 20403, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.4.3: 自动检查更新策略优化——每天首次打开必查（自然日制）；检查失败后 2 小时即可重试，不再死等 24 小时", "updatedAt": "2026-12-15 16:03"}
