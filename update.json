@@ -1,1 +1,1 @@
-{"versionName": "2.4.1", "versionCode": 20401, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.4.1: 自动连播支持选择方向：上滑（短剧，默认）/左滑（小说翻页）", "updatedAt": "2026-12-15 15:14"}
+{"versionName": "2.4.2", "versionCode": 20402, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.4.2: 修复\"发现新版本却看不到更新卡\"——安装按钮同步出现在「关于与更新」分区里，手动检查发现新版本时自动滚回顶部；顶部卡片与底部按钮下载状态同步", "updatedAt": "2026-12-15 15:23"}
