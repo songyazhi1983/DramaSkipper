@@ -1,1 +1,1 @@
-{"versionName": "2.3.6", "versionCode": 20306, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.3.6: 修复\"已是最新版本\"被误报为检查失败（IllegalStateException: UP_TO_DATE）——检查结果改用密封类型返回，不再用异常做控制流", "updatedAt": "2026-12-11 18:34"}
+{"versionName": "2.4.0", "versionCode": 20400, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.4.0: 新增「自动连播」——可设定间隔（5–120秒）循环自动上滑，免手刷；广告在场时自动让位给跳广告逻辑；统计新增\"定时上滑\"计数", "updatedAt": "2026-12-15 15:12"}
