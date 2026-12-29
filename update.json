@@ -1,1 +1,1 @@
-{"versionName": "2.5.0", "versionCode": 20500, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.5.0: 新增「多机监控」——每台手机把心跳/计数/最近动作上报到 GitHub 仓库，任意一台手机可查看其他手机的工作状态（逐台自愿：填机名+令牌+开开关才上报，未配置的手机完全静默）", "updatedAt": "2026-12-29 11:27"}
+{"versionName": "2.5.1", "versionCode": 20501, "apkUrl": "https://github.com/songyazhi1983/DramaSkipper/releases/latest/download/DramaSkipper-release.apk", "notes": "2.5.1: 多机监控改为局域网实时互看（同一 Wi-Fi 下实时查看其他手机的当前界面与最近操作，无云端不外传）；多机监控为隐藏功能——连点应用标题 7 次解锁", "updatedAt": "2026-12-29 12:02"}
